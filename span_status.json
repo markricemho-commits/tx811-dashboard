@@ -1,0 +1,2536 @@
+{
+ "generated": "2026-12-26T02:48-08:00",
+ "rule": "done = every span in the ticket area is Fiber Placed, Ready for QC, Complete or Existing",
+ "enabled": true,
+ "tickets": {
+  "2685053675": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 1,
+    "Conduit Placed": 1
+   }
+  },
+  "2684494409": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2684494334": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 12
+   }
+  },
+  "2684255620": {
+   "status": "done",
+   "spans": {
+    "Existing": 3
+   }
+  },
+  "2684132464": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2684132339": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 12
+   }
+  },
+  "2684132294": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2684132219": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 12
+   }
+  },
+  "2684132082": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 12
+   }
+  },
+  "2685068884": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 2,
+    "Proposed": 56
+   }
+  },
+  "2685068877": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 29
+   }
+  },
+  "2685068856": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 29
+   }
+  },
+  "2685068837": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 29
+   }
+  },
+  "2685068831": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 40
+   }
+  },
+  "2685068795": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 37
+   }
+  },
+  "2685068711": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 14
+   }
+  },
+  "2685068690": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 17
+   }
+  },
+  "2685068665": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 20,
+    "Fiber Placed": 1
+   }
+  },
+  "2685068597": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 19
+   }
+  },
+  "2685068572": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 2,
+    "Proposed": 2
+   }
+  },
+  "2685057263": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 42
+   }
+  },
+  "2685057078": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 44,
+    "Existing": 1,
+    "Fiber Placed": 1
+   }
+  },
+  "2685057053": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 39,
+    "Fiber Placed": 26
+   }
+  },
+  "2685057032": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 9,
+    "Conduit Placed": 21
+   }
+  },
+  "2685057000": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 31,
+    "Fiber Placed": 14
+   }
+  },
+  "2685056963": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 41,
+    "Fiber Placed": 22
+   }
+  },
+  "2685056928": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 13,
+    "Fiber Placed": 14
+   }
+  },
+  "2685056906": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 22,
+    "Fiber Placed": 23
+   }
+  },
+  "2685056878": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2685056857": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 29
+   }
+  },
+  "2685056834": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6
+   }
+  },
+  "2685056794": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 24
+   }
+  },
+  "2685056775": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 30
+   }
+  },
+  "2685056758": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 37,
+    "Fiber Placed": 1
+   }
+  },
+  "2685056731": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 6,
+    "Fiber Placed": 1
+   }
+  },
+  "2685056696": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 75
+   }
+  },
+  "2685056676": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2685056640": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 10,
+    "Fiber Placed": 7
+   }
+  },
+  "2685056612": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2685056565": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 34
+   }
+  },
+  "2685056051": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 8,
+    "Conduit Placed": 4
+   }
+  },
+  "2684502229": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 4
+   }
+  },
+  "2684363418": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 44,
+    "Existing": 1,
+    "Fiber Placed": 1
+   }
+  },
+  "2684363240": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 22,
+    "Fiber Placed": 23
+   }
+  },
+  "2684363184": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2684363154": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 29
+   }
+  },
+  "2684363124": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6
+   }
+  },
+  "2684363088": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 24
+   }
+  },
+  "2684363055": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 30
+   }
+  },
+  "2684363023": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 37,
+    "Fiber Placed": 1
+   }
+  },
+  "2684362984": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 6,
+    "Fiber Placed": 1
+   }
+  },
+  "2684362945": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 75
+   }
+  },
+  "2684362923": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 42
+   }
+  },
+  "2684362893": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2684362864": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 10,
+    "Fiber Placed": 7
+   }
+  },
+  "2684362822": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2684362788": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 34
+   }
+  },
+  "2684362743": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 8,
+    "Conduit Placed": 4
+   }
+  },
+  "2684248420": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17
+   }
+  },
+  "2684248383": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15
+   }
+  },
+  "2684248098": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15
+   }
+  },
+  "2684248021": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2684247989": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 13
+   }
+  },
+  "2684247599": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 18
+   }
+  },
+  "2684247492": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2684247435": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17
+   }
+  },
+  "2684247386": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2684245886": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17
+   }
+  },
+  "2684245554": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 3,
+    "Fiber Placed": 1
+   }
+  },
+  "2683810146": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 39,
+    "Fiber Placed": 26
+   }
+  },
+  "2683810073": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 9,
+    "Conduit Placed": 21
+   }
+  },
+  "2683809988": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 31,
+    "Fiber Placed": 14
+   }
+  },
+  "2683809950": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 41,
+    "Fiber Placed": 22
+   }
+  },
+  "2683809879": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 13,
+    "Fiber Placed": 14
+   }
+  },
+  "2683809750": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 22,
+    "Fiber Placed": 23
+   }
+  },
+  "2683809650": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 29
+   }
+  },
+  "2683809609": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2683809555": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6
+   }
+  },
+  "2683809534": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6
+   }
+  },
+  "2683809515": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6
+   }
+  },
+  "2683809450": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 24
+   }
+  },
+  "2683809418": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 30
+   }
+  },
+  "2683809366": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 37,
+    "Fiber Placed": 1
+   }
+  },
+  "2683809066": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 44,
+    "Existing": 1,
+    "Fiber Placed": 1
+   }
+  },
+  "2683809027": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 6,
+    "Fiber Placed": 1
+   }
+  },
+  "2683808968": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 75
+   }
+  },
+  "2683808936": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 42
+   }
+  },
+  "2683808892": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2683808865": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2683808793": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 34
+   }
+  },
+  "2683808753": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 10,
+    "Fiber Placed": 7
+   }
+  },
+  "2683700595": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 8,
+    "Conduit Placed": 4
+   }
+  },
+  "2683429649": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 27,
+    "Existing": 2
+   }
+  },
+  "2683429618": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9,
+    "Proposed": 1
+   }
+  },
+  "2683429594": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 18,
+    "Proposed": 1
+   }
+  },
+  "2683429577": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 20,
+    "Existing": 1
+   }
+  },
+  "2683429555": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 21
+   }
+  },
+  "2683429528": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15,
+    "Existing": 1
+   }
+  },
+  "2683429491": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 31,
+    "Existing": 2
+   }
+  },
+  "2683429092": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 26,
+    "Fiber Placed": 19
+   }
+  },
+  "2685508238": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2685508191": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2685508128": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2685508077": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2685068224": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 2
+   }
+  },
+  "2685068209": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 2
+   }
+  },
+  "2685068199": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 1
+   }
+  },
+  "2685068169": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2685068140": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2685068136": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2685068117": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2685068100": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2685068066": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2684488513": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 3,
+    "Conduit Placed": 3,
+    "Existing": 3
+   }
+  },
+  "2684488435": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 3,
+    "Conduit Placed": 3,
+    "Existing": 3
+   }
+  },
+  "2685171058": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 12,
+    "Fiber Placed": 14
+   }
+  },
+  "2685171045": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 4,
+    "Conduit Placed": 10
+   }
+  },
+  "2684817271": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2684378160": {
+   "status": "unknown",
+   "spans": {}
+  },
+  "2684141625": {
+   "status": "pending",
+   "spans": {
+    "Existing": 2,
+    "Conduit Placed": 9,
+    "Fiber Placed": 6
+   }
+  },
+  "2684131266": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 12,
+    "Fiber Placed": 14
+   }
+  },
+  "2684131205": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 4,
+    "Fiber Placed": 8
+   }
+  },
+  "2683561965": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 4,
+    "Conduit Placed": 10
+   }
+  },
+  "2683561929": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 4,
+    "Fiber Placed": 8
+   }
+  },
+  "2683561914": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 18,
+    "Fiber Placed": 4
+   }
+  },
+  "2683561832": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 17,
+    "Conduit Placed": 18
+   }
+  },
+  "2683561750": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 8,
+    "Conduit Placed": 21
+   }
+  },
+  "2683561590": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 7,
+    "Fiber Placed": 11
+   }
+  },
+  "2683561535": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Fiber Placed": 9,
+    "Conduit Placed": 19
+   }
+  },
+  "2683560392": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 12,
+    "Fiber Placed": 14
+   }
+  },
+  "2683555141": {
+   "status": "pending",
+   "spans": {
+    "Existing": 2,
+    "Conduit Placed": 23,
+    "Fiber Placed": 7
+   }
+  },
+  "2683554276": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11,
+    "Fiber Placed": 6
+   }
+  },
+  "2683554231": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 4,
+    "Fiber Placed": 3
+   }
+  },
+  "2683554219": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6,
+    "Fiber Placed": 5
+   }
+  },
+  "2683554203": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7,
+    "Fiber Placed": 8
+   }
+  },
+  "2683554182": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 23,
+    "Fiber Placed": 29
+   }
+  },
+  "2683554169": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 21,
+    "Existing": 2,
+    "Fiber Placed": 20
+   }
+  },
+  "2685742591": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 14,
+    "Fiber Placed": 14
+   }
+  },
+  "2685740656": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 10,
+    "Conduit Placed": 2
+   }
+  },
+  "2685740646": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 24
+   }
+  },
+  "2685740609": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 24
+   }
+  },
+  "2685740604": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 22
+   }
+  },
+  "2685740594": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 38,
+    "Fiber Placed": 3
+   }
+  },
+  "2685740577": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 13,
+    "Proposed": 1,
+    "Fiber Placed": 11
+   }
+  },
+  "2685740569": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2685735755": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 10,
+    "Conduit Placed": 7,
+    "Fiber Placed": 7
+   }
+  },
+  "2685735737": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 14,
+    "Conduit Placed": 1
+   }
+  },
+  "2685735715": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 4,
+    "Proposed": 2,
+    "Fiber Placed": 4
+   }
+  },
+  "2685735678": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 34,
+    "Fiber Placed": 2
+   }
+  },
+  "2685735660": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 16
+   }
+  },
+  "2685735633": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 14,
+    "Proposed": 1,
+    "Fiber Placed": 11
+   }
+  },
+  "2685735616": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 8
+   }
+  },
+  "2685735590": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 10
+   }
+  },
+  "2685735563": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 30
+   }
+  },
+  "2685735295": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 23,
+    "Fiber Placed": 2
+   }
+  },
+  "2685735272": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 18
+   }
+  },
+  "2685735246": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 41
+   }
+  },
+  "2685735221": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 12
+   }
+  },
+  "2685735198": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 5,
+    "Conduit Placed": 1
+   }
+  },
+  "2685627882": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 3
+   }
+  },
+  "2685625722": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 13
+   }
+  },
+  "2685625709": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2685625637": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 2
+   }
+  },
+  "2685625615": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 33
+   }
+  },
+  "2685625570": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2685625548": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 19
+   }
+  },
+  "2685509834": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 4,
+    "Proposed": 1,
+    "Conduit Placed": 1
+   }
+  },
+  "2685509818": {
+   "status": "pending",
+   "spans": {
+    "Removed": 4,
+    "Conduit Placed": 2,
+    "Fiber Placed": 10
+   }
+  },
+  "2685502134": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 8,
+    "Conduit Placed": 1
+   }
+  },
+  "2685501181": {
+   "status": "pending",
+   "spans": {
+    "Removed": 5,
+    "Conduit Placed": 1,
+    "Fiber Placed": 2
+   }
+  },
+  "2685295466": {
+   "status": "done",
+   "spans": {
+    "Fiber Placed": 4
+   }
+  },
+  "2685289192": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 22
+   }
+  },
+  "2685289169": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 3,
+    "Fiber Placed": 6
+   }
+  },
+  "2685289158": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 40,
+    "Fiber Placed": 5
+   }
+  },
+  "2685289142": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17
+   }
+  },
+  "2685289129": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 19
+   }
+  },
+  "2685182289": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2685182282": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 1,
+    "Conduit Placed": 14
+   }
+  },
+  "2685182271": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15
+   }
+  },
+  "2685182263": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6
+   }
+  },
+  "2685182256": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 10
+   }
+  },
+  "2685182253": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2685182246": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2685182238": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2685180994": {
+   "status": "pending",
+   "spans": {
+    "Removed": 5,
+    "Fiber Placed": 18,
+    "Conduit Placed": 1
+   }
+  },
+  "2685179004": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 13
+   }
+  },
+  "2685178976": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 16
+   }
+  },
+  "2685178961": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 1,
+    "Conduit Placed": 9
+   }
+  },
+  "2685178942": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2685178897": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15
+   }
+  },
+  "2685178890": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15
+   }
+  },
+  "2685178852": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 12,
+    "Fiber Placed": 1
+   }
+  },
+  "2685178820": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15
+   }
+  },
+  "2685178807": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 16
+   }
+  },
+  "2685178760": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 8
+   }
+  },
+  "2685178710": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 19
+   }
+  },
+  "2685178690": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2685178675": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17
+   }
+  },
+  "2685178650": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 14,
+    "Conduit Placed": 3
+   }
+  },
+  "2685178630": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17,
+    "Fiber Placed": 2
+   }
+  },
+  "2685178614": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 22
+   }
+  },
+  "2685178594": {
+   "status": "done",
+   "spans": {
+    "Fiber Placed": 7
+   }
+  },
+  "2685053631": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 25,
+    "Conduit Placed": 6
+   }
+  },
+  "2685053622": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 26
+   }
+  },
+  "2685053613": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 12,
+    "Conduit Placed": 1,
+    "Proposed": 1
+   }
+  },
+  "2685053603": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 2,
+    "Fiber Placed": 17
+   }
+  },
+  "2685053595": {
+   "status": "done",
+   "spans": {
+    "Fiber Placed": 4
+   }
+  },
+  "2685053584": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 55
+   }
+  },
+  "2685053575": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 5,
+    "Conduit Placed": 33
+   }
+  },
+  "2685053568": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 1,
+    "Conduit Placed": 16
+   }
+  },
+  "2685053563": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 13,
+    "Fiber Placed": 1
+   }
+  },
+  "2685053559": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 11,
+    "Conduit Placed": 1
+   }
+  },
+  "2685053557": {
+   "status": "done",
+   "spans": {
+    "Fiber Placed": 7
+   }
+  },
+  "2685053551": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9,
+    "Fiber Placed": 1
+   }
+  },
+  "2685053543": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 8,
+    "Proposed": 1,
+    "Conduit Placed": 1
+   }
+  },
+  "2685053532": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 6,
+    "Conduit Placed": 1
+   }
+  },
+  "2684815283": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6
+   }
+  },
+  "2684815279": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 8
+   }
+  },
+  "2684815275": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 52,
+    "Fiber Placed": 2
+   }
+  },
+  "2684815269": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 23,
+    "Fiber Placed": 1
+   }
+  },
+  "2684815264": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 13
+   }
+  },
+  "2684815260": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 47,
+    "Existing": 1,
+    "Fiber Placed": 1
+   }
+  },
+  "2684815253": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 37
+   }
+  },
+  "2684815249": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 45
+   }
+  },
+  "2684815245": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 23
+   }
+  },
+  "2684815239": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 45,
+    "Fiber Placed": 1
+   }
+  },
+  "2684815234": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 44
+   }
+  },
+  "2684815230": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 23
+   }
+  },
+  "2684815226": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17
+   }
+  },
+  "2684815222": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 12
+   }
+  },
+  "2684815217": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 29
+   }
+  },
+  "2684815212": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 30,
+    "Fiber Placed": 1
+   }
+  },
+  "2684815208": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 123,
+    "Fiber Placed": 27
+   }
+  },
+  "2684504442": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 1,
+    "Fiber Placed": 6
+   }
+  },
+  "2684598835": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 10,
+    "Conduit Placed": 2
+   }
+  },
+  "2684598824": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 30,
+    "Conduit Placed": 4
+   }
+  },
+  "2684598814": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 26,
+    "Conduit Placed": 3
+   }
+  },
+  "2684598791": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 1,
+    "Fiber Placed": 11
+   }
+  },
+  "2684482276": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 1,
+    "Conduit Placed": 20,
+    "Fiber Placed": 6
+   }
+  },
+  "2684482264": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6,
+    "Fiber Placed": 9
+   }
+  },
+  "2684482247": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6
+   }
+  },
+  "2684482232": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 5
+   }
+  },
+  "2684482214": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 5
+   }
+  },
+  "2684482203": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 4
+   }
+  },
+  "2684482187": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 5
+   }
+  },
+  "2684482164": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2684482154": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7,
+    "Fiber Placed": 5
+   }
+  },
+  "2684482138": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 3,
+    "Fiber Placed": 8
+   }
+  },
+  "2684482132": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 37,
+    "Fiber Placed": 4
+   }
+  },
+  "2684482123": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9,
+    "Fiber Placed": 5
+   }
+  },
+  "2684482112": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 10,
+    "Fiber Placed": 4
+   }
+  },
+  "2684482101": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 5
+   }
+  },
+  "2684482091": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 7,
+    "Conduit Placed": 4
+   }
+  },
+  "2684482085": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 2
+   }
+  },
+  "2684482077": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6,
+    "Fiber Placed": 15
+   }
+  },
+  "2684482070": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 25,
+    "Proposed": 1,
+    "Fiber Placed": 16
+   }
+  },
+  "2684482063": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 1,
+    "Conduit Placed": 9,
+    "Fiber Placed": 5
+   }
+  },
+  "2684482054": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 4,
+    "Fiber Placed": 2
+   }
+  },
+  "2684482036": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 39
+   }
+  },
+  "2684482023": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 23,
+    "Fiber Placed": 6
+   }
+  },
+  "2684482013": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 5
+   }
+  },
+  "2684482001": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 3
+   }
+  },
+  "2684481992": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 24,
+    "Fiber Placed": 2
+   }
+  },
+  "2684361967": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 8
+   }
+  },
+  "2684361955": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 1,
+    "Fiber Placed": 10
+   }
+  },
+  "2684361948": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2684361934": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2684361923": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6
+   }
+  },
+  "2684361915": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15,
+    "Fiber Placed": 1
+   }
+  },
+  "2684361903": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17,
+    "Fiber Placed": 6
+   }
+  },
+  "2684361892": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 22
+   }
+  },
+  "2684361880": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 16
+   }
+  },
+  "2684361874": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 36
+   }
+  },
+  "2684361864": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 23,
+    "Proposed": 1,
+    "Fiber Placed": 6
+   }
+  },
+  "2684361854": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 21,
+    "Proposed": 1,
+    "Fiber Placed": 5
+   }
+  },
+  "2684361849": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 14
+   }
+  },
+  "2684361842": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 5
+   }
+  },
+  "2684361831": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2684361824": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 10
+   }
+  },
+  "2684361814": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2684361809": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 3
+   }
+  },
+  "2684361799": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2684361787": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2684361777": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 32
+   }
+  },
+  "2684361770": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2684361763": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2684361751": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 12
+   }
+  },
+  "2684361744": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 5
+   }
+  },
+  "2684361735": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2684361732": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 5
+   }
+  },
+  "2684361727": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2684361722": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2684361718": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2684361714": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 5
+   }
+  },
+  "2684361708": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 16
+   }
+  },
+  "2684361701": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 10,
+    "Conduit Placed": 1
+   }
+  },
+  "2684255975": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 16
+   }
+  },
+  "2684255959": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 14,
+    "Fiber Placed": 14
+   }
+  },
+  "2684255943": {
+   "status": "pending",
+   "spans": {
+    "Proposed": 10,
+    "Conduit Placed": 7,
+    "Fiber Placed": 7
+   }
+  },
+  "2684255926": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 23,
+    "Fiber Placed": 2
+   }
+  },
+  "2684255905": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 12
+   }
+  },
+  "2684251146": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2684251130": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 18
+   }
+  },
+  "2684251090": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 10,
+    "Conduit Placed": 2
+   }
+  },
+  "2684251071": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 14,
+    "Conduit Placed": 1
+   }
+  },
+  "2684251046": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 4,
+    "Proposed": 2,
+    "Fiber Placed": 4
+   }
+  },
+  "2684251007": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 24
+   }
+  },
+  "2684250989": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 34,
+    "Fiber Placed": 2
+   }
+  },
+  "2684250974": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 28,
+    "Conduit Placed": 30,
+    "Existing": 2
+   }
+  },
+  "2684250960": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 14,
+    "Proposed": 1,
+    "Fiber Placed": 11
+   }
+  },
+  "2684250945": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 10
+   }
+  },
+  "2684250922": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 30
+   }
+  },
+  "2684250896": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 24
+   }
+  },
+  "2684250883": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 8
+   }
+  },
+  "2684250809": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 41
+   }
+  },
+  "2684250789": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 22
+   }
+  },
+  "2684250769": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 13,
+    "Proposed": 1,
+    "Fiber Placed": 11
+   }
+  },
+  "2684250752": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 5,
+    "Conduit Placed": 1
+   }
+  },
+  "2684250736": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 38,
+    "Fiber Placed": 3
+   }
+  },
+  "2684132808": {
+   "status": "pending",
+   "spans": {
+    "Removed": 5,
+    "Conduit Placed": 1,
+    "Fiber Placed": 2
+   }
+  },
+  "2684120815": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2684120799": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 3
+   }
+  },
+  "2684120781": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 2
+   }
+  },
+  "2684120771": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 33
+   }
+  },
+  "2684120760": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2684120751": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 13
+   }
+  },
+  "2684120744": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 19
+   }
+  },
+  "2684018746": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 8,
+    "Conduit Placed": 1
+   }
+  },
+  "2684018741": {
+   "status": "pending",
+   "spans": {
+    "Removed": 4,
+    "Conduit Placed": 2,
+    "Fiber Placed": 10
+   }
+  },
+  "2684018735": {
+   "status": "pending",
+   "spans": {
+    "Removed": 5,
+    "Fiber Placed": 18,
+    "Conduit Placed": 1
+   }
+  },
+  "2683802468": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 4,
+    "Proposed": 1,
+    "Conduit Placed": 1
+   }
+  },
+  "2683791623": {
+   "status": "done",
+   "spans": {
+    "Fiber Placed": 4
+   }
+  },
+  "2683791611": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 22
+   }
+  },
+  "2683791592": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 3,
+    "Fiber Placed": 6
+   }
+  },
+  "2683791578": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 40,
+    "Fiber Placed": 5
+   }
+  },
+  "2683791573": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17
+   }
+  },
+  "2683791554": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 19
+   }
+  },
+  "2683665011": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15
+   }
+  },
+  "2683664999": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 16
+   }
+  },
+  "2683664977": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 13
+   }
+  },
+  "2683664960": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15
+   }
+  },
+  "2683664950": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 16
+   }
+  },
+  "2683664938": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 1,
+    "Conduit Placed": 14
+   }
+  },
+  "2683664918": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 1,
+    "Conduit Placed": 9
+   }
+  },
+  "2683664906": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2683664895": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 6
+   }
+  },
+  "2683664883": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15
+   }
+  },
+  "2683664873": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 15
+   }
+  },
+  "2683664861": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2683664847": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2683664836": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17
+   }
+  },
+  "2683664824": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9
+   }
+  },
+  "2683664807": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 10
+   }
+  },
+  "2683664790": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 12,
+    "Fiber Placed": 1
+   }
+  },
+  "2683664771": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 11
+   }
+  },
+  "2683664755": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 8
+   }
+  },
+  "2683664741": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 7
+   }
+  },
+  "2683664731": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 19
+   }
+  },
+  "2683664715": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17,
+    "Fiber Placed": 2
+   }
+  },
+  "2683664702": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 14,
+    "Conduit Placed": 3
+   }
+  },
+  "2683664691": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 8,
+    "Conduit Placed": 1
+   }
+  },
+  "2683664679": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 22
+   }
+  },
+  "2683664668": {
+   "status": "done",
+   "spans": {
+    "Fiber Placed": 7
+   }
+  },
+  "2683543078": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 25,
+    "Conduit Placed": 6
+   }
+  },
+  "2683543065": {
+   "status": "done",
+   "spans": {
+    "Fiber Placed": 4
+   }
+  },
+  "2683543051": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 26
+   }
+  },
+  "2683543034": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 1,
+    "Conduit Placed": 16
+   }
+  },
+  "2683543024": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 2,
+    "Fiber Placed": 17
+   }
+  },
+  "2683543011": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 55
+   }
+  },
+  "2683542994": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 5,
+    "Conduit Placed": 33
+   }
+  },
+  "2683542974": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 13,
+    "Fiber Placed": 1
+   }
+  },
+  "2683542955": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 11,
+    "Conduit Placed": 1
+   }
+  },
+  "2683542940": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 6,
+    "Conduit Placed": 1
+   }
+  },
+  "2683542926": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 12,
+    "Conduit Placed": 1,
+    "Proposed": 1
+   }
+  },
+  "2683542916": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 9,
+    "Fiber Placed": 1
+   }
+  },
+  "2683542899": {
+   "status": "pending",
+   "spans": {
+    "Fiber Placed": 8,
+    "Proposed": 1,
+    "Conduit Placed": 1
+   }
+  },
+  "2683542890": {
+   "status": "done",
+   "spans": {
+    "Fiber Placed": 7
+   }
+  },
+  "2683315025": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 47,
+    "Existing": 1,
+    "Fiber Placed": 1
+   }
+  },
+  "2683315024": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 37
+   }
+  },
+  "2683315015": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 45
+   }
+  },
+  "2683315010": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 23
+   }
+  },
+  "2683315002": {
+   "status": "pending",
+   "spans": {
+    "Existing": 1,
+    "Conduit Placed": 45,
+    "Fiber Placed": 1
+   }
+  },
+  "2683314995": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 44
+   }
+  },
+  "2683314987": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 23
+   }
+  },
+  "2683314977": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 17
+   }
+  },
+  "2683314969": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 12
+   }
+  },
+  "2683314967": {
+   "status": "pending",
+   "spans": {
+    "Conduit Placed": 29
+   }
+  }
+ },
+ "tally": {
+  "pending": 366,
+  "done": 9,
+  "unknown": 12
+ }
+}
